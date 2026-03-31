@@ -1,0 +1,518 @@
+2025-10-07 16:32:15,715 - INFO - STDOUT - [1/3] Fetching USERS ...
+2025-10-07 16:32:15,715 - INFO - STDOUT - Users Fetch started
+2025-10-07 16:32:37,904 - ERROR - STDERR - Traceback (most recent call last):
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/Users/sachindesai/Desktop/Embla/Embla_Robust_logged.py", line 385, in <module>
+2025-10-07 16:32:37,908 - ERROR - STDERR -     raise SystemExit(main())
+2025-10-07 16:32:37,908 - ERROR - STDERR -                      ~~~~^^
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/Users/sachindesai/Desktop/Embla/Embla_Robust_logged.py", line 337, in main
+2025-10-07 16:32:37,908 - ERROR - STDERR -     users_df = fetch_users_df()
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/Users/sachindesai/Desktop/Embla/Embla_Robust_logged.py", line 283, in fetch_users_df
+2025-10-07 16:32:37,908 - ERROR - STDERR -     rows = _paged_get("v2/users")
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/Users/sachindesai/Desktop/Embla/Embla_Robust_logged.py", line 166, in _paged_get
+2025-10-07 16:32:37,908 - ERROR - STDERR -     payload = _request_json("POST", url, params=params)
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/Users/sachindesai/Desktop/Embla/Embla_Robust_logged.py", line 115, in _request_json
+2025-10-07 16:32:37,908 - ERROR - STDERR -     resp = requests.request(method, url, verify=True, headers=HEADERS, params=params, timeout=TIMEOUT)
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/site-packages/requests/api.py", line 59, in request
+2025-10-07 16:32:37,908 - ERROR - STDERR -     return session.request(method=method, url=url, **kwargs)
+2025-10-07 16:32:37,908 - ERROR - STDERR -            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/site-packages/requests/sessions.py", line 589, in request
+2025-10-07 16:32:37,908 - ERROR - STDERR -     resp = self.send(prep, **send_kwargs)
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/site-packages/requests/sessions.py", line 703, in send
+2025-10-07 16:32:37,908 - ERROR - STDERR -     r = adapter.send(request, **kwargs)
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/site-packages/requests/adapters.py", line 667, in send
+2025-10-07 16:32:37,908 - ERROR - STDERR -     resp = conn.urlopen(
+2025-10-07 16:32:37,908 - ERROR - STDERR -         method=request.method,
+2025-10-07 16:32:37,908 - ERROR - STDERR -     ...<9 lines>...
+2025-10-07 16:32:37,908 - ERROR - STDERR -         chunked=chunked,
+2025-10-07 16:32:37,908 - ERROR - STDERR -     )
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+2025-10-07 16:32:37,908 - ERROR - STDERR -     response = self._make_request(
+2025-10-07 16:32:37,908 - ERROR - STDERR -         conn,
+2025-10-07 16:32:37,908 - ERROR - STDERR -     ...<10 lines>...
+2025-10-07 16:32:37,908 - ERROR - STDERR -         **response_kw,
+2025-10-07 16:32:37,908 - ERROR - STDERR -     )
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/site-packages/urllib3/connectionpool.py", line 534, in _make_request
+2025-10-07 16:32:37,908 - ERROR - STDERR -     response = conn.getresponse()
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/site-packages/urllib3/connection.py", line 516, in getresponse
+2025-10-07 16:32:37,908 - ERROR - STDERR -     httplib_response = super().getresponse()
+2025-10-07 16:32:37,908 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/http/client.py", line 1430, in getresponse
+2025-10-07 16:32:37,909 - ERROR - STDERR -     response.begin()
+2025-10-07 16:32:37,909 - ERROR - STDERR -     ~~~~~~~~~~~~~~^^
+2025-10-07 16:32:37,909 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/http/client.py", line 331, in begin
+2025-10-07 16:32:37,909 - ERROR - STDERR -     version, status, reason = self._read_status()
+2025-10-07 16:32:37,909 - ERROR - STDERR -                               ~~~~~~~~~~~~~~~~~^^
+2025-10-07 16:32:37,909 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/http/client.py", line 292, in _read_status
+2025-10-07 16:32:37,909 - ERROR - STDERR -     line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+2025-10-07 16:32:37,909 - ERROR - STDERR -                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+2025-10-07 16:32:37,909 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/socket.py", line 719, in readinto
+2025-10-07 16:32:37,909 - ERROR - STDERR -     return self._sock.recv_into(b)
+2025-10-07 16:32:37,909 - ERROR - STDERR -            ~~~~~~~~~~~~~~~~~~~~^^^
+2025-10-07 16:32:37,909 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/ssl.py", line 1304, in recv_into
+2025-10-07 16:32:37,909 - ERROR - STDERR -     return self.read(nbytes, buffer)
+2025-10-07 16:32:37,909 - ERROR - STDERR -            ~~~~~~~~~^^^^^^^^^^^^^^^^
+2025-10-07 16:32:37,909 - ERROR - STDERR -   File "/opt/anaconda3/lib/python3.13/ssl.py", line 1138, in read
+2025-10-07 16:32:37,909 - ERROR - STDERR -     return self._sslobj.read(len, buffer)
+2025-10-07 16:32:37,909 - ERROR - STDERR -            ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+2025-10-07 16:32:37,909 - ERROR - STDERR - KeyboardInterrupt
+2025-10-09 23:09:40,381 - INFO - STDOUT - [1/3] Fetching USERS ...
+2025-10-09 23:09:40,382 - INFO - STDOUT - Users Fetch started
+2025-10-09 23:17:08,761 - INFO - STDOUT - Users Fetch Ended
+2025-10-09 23:17:10,675 - INFO - STDOUT -     -> users.csv (rows=29612)
+2025-10-09 23:17:10,699 - INFO - STDOUT - {11319}
+2025-10-09 23:17:10,699 - INFO - STDOUT - [2/3] Fetching USER APPLICATIONS for 11319 users (threads=4) ...
+2025-10-09 23:17:14,658 - INFO - STDOUT -   ...apps fetched for 25/11319 users
+2025-10-09 23:17:18,079 - INFO - STDOUT -   ...apps fetched for 50/11319 users
+2025-10-09 23:17:23,047 - INFO - STDOUT -   ...apps fetched for 75/11319 users
+2025-10-09 23:17:26,418 - INFO - STDOUT -   ...apps fetched for 100/11319 users
+2025-10-09 23:17:30,268 - INFO - STDOUT -   ...apps fetched for 125/11319 users
+2025-10-09 23:17:34,080 - INFO - STDOUT -   ...apps fetched for 150/11319 users
+2025-10-09 23:17:38,966 - INFO - STDOUT -   ...apps fetched for 175/11319 users
+2025-10-09 23:17:42,316 - INFO - STDOUT -   ...apps fetched for 200/11319 users
+2025-10-09 23:17:45,335 - INFO - STDOUT -   ...apps fetched for 225/11319 users
+2025-10-09 23:17:50,083 - INFO - STDOUT -   ...apps fetched for 250/11319 users
+2025-10-09 23:17:53,576 - INFO - STDOUT -   ...apps fetched for 275/11319 users
+2025-10-09 23:17:57,258 - INFO - STDOUT -   ...apps fetched for 300/11319 users
+2025-10-09 23:18:01,009 - INFO - STDOUT -   ...apps fetched for 325/11319 users
+2025-10-09 23:18:05,352 - INFO - STDOUT -   ...apps fetched for 350/11319 users
+2025-10-09 23:18:09,105 - INFO - STDOUT -   ...apps fetched for 375/11319 users
+2025-10-09 23:18:12,775 - INFO - STDOUT -   ...apps fetched for 400/11319 users
+2025-10-09 23:18:16,130 - INFO - STDOUT -   ...apps fetched for 425/11319 users
+2025-10-09 23:18:20,726 - INFO - STDOUT -   ...apps fetched for 450/11319 users
+2025-10-09 23:18:23,798 - INFO - STDOUT -   ...apps fetched for 475/11319 users
+2025-10-09 23:18:27,000 - INFO - STDOUT -   ...apps fetched for 500/11319 users
+2025-10-09 23:18:31,239 - INFO - STDOUT -   ...apps fetched for 525/11319 users
+2025-10-09 23:18:35,278 - INFO - STDOUT -   ...apps fetched for 550/11319 users
+2025-10-09 23:18:39,136 - INFO - STDOUT -   ...apps fetched for 575/11319 users
+2025-10-09 23:18:42,194 - INFO - STDOUT -   ...apps fetched for 600/11319 users
+2025-10-09 23:18:46,538 - INFO - STDOUT -   ...apps fetched for 625/11319 users
+2025-10-09 23:18:50,091 - INFO - STDOUT -   ...apps fetched for 650/11319 users
+2025-10-09 23:18:53,418 - INFO - STDOUT -   ...apps fetched for 675/11319 users
+2025-10-09 23:18:57,142 - INFO - STDOUT -   ...apps fetched for 700/11319 users
+2025-10-09 23:19:00,865 - INFO - STDOUT -   ...apps fetched for 725/11319 users
+2025-10-09 23:19:04,894 - INFO - STDOUT -   ...apps fetched for 750/11319 users
+2025-10-09 23:19:08,412 - INFO - STDOUT -   ...apps fetched for 775/11319 users
+2025-10-09 23:19:11,778 - INFO - STDOUT -   ...apps fetched for 800/11319 users
+2025-10-09 23:19:16,702 - INFO - STDOUT -   ...apps fetched for 825/11319 users
+2025-10-09 23:19:20,206 - INFO - STDOUT -   ...apps fetched for 850/11319 users
+2025-10-09 23:19:23,990 - INFO - STDOUT -   ...apps fetched for 875/11319 users
+2025-10-09 23:19:27,622 - INFO - STDOUT -   ...apps fetched for 900/11319 users
+2025-10-09 23:19:31,463 - INFO - STDOUT -   ...apps fetched for 925/11319 users
+2025-10-09 23:19:35,625 - INFO - STDOUT -   ...apps fetched for 950/11319 users
+2025-10-09 23:19:38,740 - INFO - STDOUT -   ...apps fetched for 975/11319 users
+2025-10-09 23:19:43,270 - INFO - STDOUT -   ...apps fetched for 1000/11319 users
+2025-10-09 23:19:47,441 - INFO - STDOUT -   ...apps fetched for 1025/11319 users
+2025-10-09 23:19:50,878 - INFO - STDOUT -   ...apps fetched for 1050/11319 users
+2025-10-09 23:19:54,173 - INFO - STDOUT -   ...apps fetched for 1075/11319 users
+2025-10-09 23:19:57,847 - INFO - STDOUT -   ...apps fetched for 1100/11319 users
+2025-10-09 23:20:01,665 - INFO - STDOUT -   ...apps fetched for 1125/11319 users
+2025-10-09 23:20:05,259 - INFO - STDOUT -   ...apps fetched for 1150/11319 users
+2025-10-09 23:20:08,873 - INFO - STDOUT -   ...apps fetched for 1175/11319 users
+2025-10-09 23:20:13,710 - INFO - STDOUT -   ...apps fetched for 1200/11319 users
+2025-10-09 23:20:17,738 - INFO - STDOUT -   ...apps fetched for 1225/11319 users
+2025-10-09 23:20:21,169 - INFO - STDOUT -   ...apps fetched for 1250/11319 users
+2025-10-09 23:20:25,464 - INFO - STDOUT -   ...apps fetched for 1275/11319 users
+2025-10-09 23:20:29,149 - INFO - STDOUT -   ...apps fetched for 1300/11319 users
+2025-10-09 23:20:32,646 - INFO - STDOUT -   ...apps fetched for 1325/11319 users
+2025-10-09 23:20:35,855 - INFO - STDOUT -   ...apps fetched for 1350/11319 users
+2025-10-09 23:20:40,393 - INFO - STDOUT -   ...apps fetched for 1375/11319 users
+2025-10-09 23:20:43,847 - INFO - STDOUT -   ...apps fetched for 1400/11319 users
+2025-10-09 23:20:48,868 - INFO - STDOUT -   ...apps fetched for 1425/11319 users
+2025-10-09 23:20:52,402 - INFO - STDOUT -   ...apps fetched for 1450/11319 users
+2025-10-09 23:20:56,779 - INFO - STDOUT -   ...apps fetched for 1475/11319 users
+2025-10-09 23:21:00,380 - INFO - STDOUT -   ...apps fetched for 1500/11319 users
+2025-10-09 23:21:04,033 - INFO - STDOUT -   ...apps fetched for 1525/11319 users
+2025-10-09 23:21:07,958 - INFO - STDOUT -   ...apps fetched for 1550/11319 users
+2025-10-09 23:21:11,617 - INFO - STDOUT -   ...apps fetched for 1575/11319 users
+2025-10-09 23:21:15,060 - INFO - STDOUT -   ...apps fetched for 1600/11319 users
+2025-10-09 23:21:18,391 - INFO - STDOUT -   ...apps fetched for 1625/11319 users
+2025-10-09 23:21:22,874 - INFO - STDOUT -   ...apps fetched for 1650/11319 users
+2025-10-09 23:21:26,056 - INFO - STDOUT -   ...apps fetched for 1675/11319 users
+2025-10-09 23:21:30,224 - INFO - STDOUT -   ...apps fetched for 1700/11319 users
+2025-10-09 23:21:33,420 - INFO - STDOUT -   ...apps fetched for 1725/11319 users
+2025-10-09 23:21:37,439 - INFO - STDOUT -   ...apps fetched for 1750/11319 users
+2025-10-09 23:21:41,336 - INFO - STDOUT -   ...apps fetched for 1775/11319 users
+2025-10-09 23:21:44,783 - INFO - STDOUT -   ...apps fetched for 1800/11319 users
+2025-10-09 23:21:47,992 - INFO - STDOUT -   ...apps fetched for 1825/11319 users
+2025-10-09 23:21:52,541 - INFO - STDOUT -   ...apps fetched for 1850/11319 users
+2025-10-09 23:21:56,570 - INFO - STDOUT -   ...apps fetched for 1875/11319 users
+2025-10-09 23:21:59,618 - INFO - STDOUT -   ...apps fetched for 1900/11319 users
+2025-10-09 23:22:03,086 - INFO - STDOUT -   ...apps fetched for 1925/11319 users
+2025-10-09 23:22:07,224 - INFO - STDOUT -   ...apps fetched for 1950/11319 users
+2025-10-09 23:22:10,653 - INFO - STDOUT -   ...apps fetched for 1975/11319 users
+2025-10-09 23:22:14,199 - INFO - STDOUT -   ...apps fetched for 2000/11319 users
+2025-10-09 23:22:17,461 - INFO - STDOUT -   ...apps fetched for 2025/11319 users
+2025-10-09 23:22:21,852 - INFO - STDOUT -   ...apps fetched for 2050/11319 users
+2025-10-09 23:22:25,330 - INFO - STDOUT -   ...apps fetched for 2075/11319 users
+2025-10-09 23:22:28,966 - INFO - STDOUT -   ...apps fetched for 2100/11319 users
+2025-10-09 23:22:32,357 - INFO - STDOUT -   ...apps fetched for 2125/11319 users
+2025-10-09 23:22:36,656 - INFO - STDOUT -   ...apps fetched for 2150/11319 users
+2025-10-09 23:22:40,570 - INFO - STDOUT -   ...apps fetched for 2175/11319 users
+2025-10-09 23:22:43,781 - INFO - STDOUT -   ...apps fetched for 2200/11319 users
+2025-10-09 23:22:48,474 - INFO - STDOUT -   ...apps fetched for 2225/11319 users
+2025-10-09 23:22:52,378 - INFO - STDOUT -   ...apps fetched for 2250/11319 users
+2025-10-09 23:22:55,725 - INFO - STDOUT -   ...apps fetched for 2275/11319 users
+2025-10-09 23:22:58,814 - INFO - STDOUT -   ...apps fetched for 2300/11319 users
+2025-10-09 23:23:03,713 - INFO - STDOUT -   ...apps fetched for 2325/11319 users
+2025-10-09 23:23:06,989 - INFO - STDOUT -   ...apps fetched for 2350/11319 users
+2025-10-09 23:23:10,465 - INFO - STDOUT -   ...apps fetched for 2375/11319 users
+2025-10-09 23:23:13,942 - INFO - STDOUT -   ...apps fetched for 2400/11319 users
+2025-10-09 23:23:17,867 - INFO - STDOUT -   ...apps fetched for 2425/11319 users
+2025-10-09 23:23:21,237 - INFO - STDOUT -   ...apps fetched for 2450/11319 users
+2025-10-09 23:23:24,407 - INFO - STDOUT -   ...apps fetched for 2475/11319 users
+2025-10-09 23:23:28,017 - INFO - STDOUT -   ...apps fetched for 2500/11319 users
+2025-10-09 23:23:32,507 - INFO - STDOUT -   ...apps fetched for 2525/11319 users
+2025-10-09 23:23:35,922 - INFO - STDOUT -   ...apps fetched for 2550/11319 users
+2025-10-09 23:23:39,346 - INFO - STDOUT -   ...apps fetched for 2575/11319 users
+2025-10-09 23:23:43,068 - INFO - STDOUT -   ...apps fetched for 2600/11319 users
+2025-10-09 23:23:47,518 - INFO - STDOUT -   ...apps fetched for 2625/11319 users
+2025-10-09 23:23:50,778 - INFO - STDOUT -   ...apps fetched for 2650/11319 users
+2025-10-09 23:23:53,875 - INFO - STDOUT -   ...apps fetched for 2675/11319 users
+2025-10-09 23:23:57,964 - INFO - STDOUT -   ...apps fetched for 2700/11319 users
+2025-10-09 23:24:01,957 - INFO - STDOUT -   ...apps fetched for 2725/11319 users
+2025-10-09 23:24:05,946 - INFO - STDOUT -   ...apps fetched for 2750/11319 users
+2025-10-09 23:24:08,948 - INFO - STDOUT -   ...apps fetched for 2775/11319 users
+2025-10-09 23:24:12,888 - INFO - STDOUT -   ...apps fetched for 2800/11319 users
+2025-10-09 23:24:16,467 - INFO - STDOUT -   ...apps fetched for 2825/11319 users
+2025-10-09 23:24:19,863 - INFO - STDOUT -   ...apps fetched for 2850/11319 users
+2025-10-09 23:24:23,496 - INFO - STDOUT -   ...apps fetched for 2875/11319 users
+2025-10-09 23:24:27,409 - INFO - STDOUT -   ...apps fetched for 2900/11319 users
+2025-10-09 23:24:31,025 - INFO - STDOUT -   ...apps fetched for 2925/11319 users
+2025-10-09 23:24:35,124 - INFO - STDOUT -   ...apps fetched for 2950/11319 users
+2025-10-09 23:24:38,558 - INFO - STDOUT -   ...apps fetched for 2975/11319 users
+2025-10-09 23:24:43,135 - INFO - STDOUT -   ...apps fetched for 3000/11319 users
+2025-10-09 23:24:46,349 - INFO - STDOUT -   ...apps fetched for 3025/11319 users
+2025-10-09 23:24:50,602 - INFO - STDOUT -   ...apps fetched for 3050/11319 users
+2025-10-09 23:24:55,391 - INFO - STDOUT -   ...apps fetched for 3075/11319 users
+2025-10-09 23:24:59,226 - INFO - STDOUT -   ...apps fetched for 3100/11319 users
+2025-10-09 23:25:02,788 - INFO - STDOUT -   ...apps fetched for 3125/11319 users
+2025-10-09 23:25:06,563 - INFO - STDOUT -   ...apps fetched for 3150/11319 users
+2025-10-09 23:25:11,878 - INFO - STDOUT -   ...apps fetched for 3175/11319 users
+2025-10-09 23:25:15,655 - INFO - STDOUT -   ...apps fetched for 3200/11319 users
+2025-10-09 23:25:19,836 - INFO - STDOUT -   ...apps fetched for 3225/11319 users
+2025-10-09 23:25:24,276 - INFO - STDOUT -   ...apps fetched for 3250/11319 users
+2025-10-09 23:25:27,868 - INFO - STDOUT -   ...apps fetched for 3275/11319 users
+2025-10-09 23:25:31,704 - INFO - STDOUT -   ...apps fetched for 3300/11319 users
+2025-10-09 23:25:35,489 - INFO - STDOUT -   ...apps fetched for 3325/11319 users
+2025-10-09 23:25:39,455 - INFO - STDOUT -   ...apps fetched for 3350/11319 users
+2025-10-09 23:25:43,763 - INFO - STDOUT -   ...apps fetched for 3375/11319 users
+2025-10-09 23:25:46,955 - INFO - STDOUT -   ...apps fetched for 3400/11319 users
+2025-10-09 23:25:50,281 - INFO - STDOUT -   ...apps fetched for 3425/11319 users
+2025-10-09 23:25:54,886 - INFO - STDOUT -   ...apps fetched for 3450/11319 users
+2025-10-09 23:25:58,071 - INFO - STDOUT -   ...apps fetched for 3475/11319 users
+2025-10-09 23:26:01,454 - INFO - STDOUT -   ...apps fetched for 3500/11319 users
+2025-10-09 23:26:04,572 - INFO - STDOUT -   ...apps fetched for 3525/11319 users
+2025-10-09 23:26:09,332 - INFO - STDOUT -   ...apps fetched for 3550/11319 users
+2025-10-09 23:26:13,036 - INFO - STDOUT -   ...apps fetched for 3575/11319 users
+2025-10-09 23:26:16,825 - INFO - STDOUT -   ...apps fetched for 3600/11319 users
+2025-10-09 23:26:21,132 - INFO - STDOUT -   ...apps fetched for 3625/11319 users
+2025-10-09 23:26:24,943 - INFO - STDOUT -   ...apps fetched for 3650/11319 users
+2025-10-09 23:26:28,730 - INFO - STDOUT -   ...apps fetched for 3675/11319 users
+2025-10-09 23:26:32,659 - INFO - STDOUT -   ...apps fetched for 3700/11319 users
+2025-10-09 23:26:36,599 - INFO - STDOUT -   ...apps fetched for 3725/11319 users
+2025-10-09 23:26:40,501 - INFO - STDOUT -   ...apps fetched for 3750/11319 users
+2025-10-09 23:26:43,731 - INFO - STDOUT -   ...apps fetched for 3775/11319 users
+2025-10-09 23:26:47,457 - INFO - STDOUT -   ...apps fetched for 3800/11319 users
+2025-10-09 23:26:51,520 - INFO - STDOUT -   ...apps fetched for 3825/11319 users
+2025-10-09 23:26:55,744 - INFO - STDOUT -   ...apps fetched for 3850/11319 users
+2025-10-09 23:27:00,042 - INFO - STDOUT -   ...apps fetched for 3875/11319 users
+2025-10-09 23:27:03,907 - INFO - STDOUT -   ...apps fetched for 3900/11319 users
+2025-10-09 23:27:07,920 - INFO - STDOUT -   ...apps fetched for 3925/11319 users
+2025-10-09 23:27:11,523 - INFO - STDOUT -   ...apps fetched for 3950/11319 users
+2025-10-09 23:27:14,882 - INFO - STDOUT -   ...apps fetched for 3975/11319 users
+2025-10-09 23:27:19,439 - INFO - STDOUT -   ...apps fetched for 4000/11319 users
+2025-10-09 23:27:22,830 - INFO - STDOUT -   ...apps fetched for 4025/11319 users
+2025-10-09 23:27:26,612 - INFO - STDOUT -   ...apps fetched for 4050/11319 users
+2025-10-09 23:27:30,317 - INFO - STDOUT -   ...apps fetched for 4075/11319 users
+2025-10-09 23:27:34,660 - INFO - STDOUT -   ...apps fetched for 4100/11319 users
+2025-10-09 23:27:38,435 - INFO - STDOUT -   ...apps fetched for 4125/11319 users
+2025-10-09 23:27:42,032 - INFO - STDOUT -   ...apps fetched for 4150/11319 users
+2025-10-09 23:27:46,679 - INFO - STDOUT -   ...apps fetched for 4175/11319 users
+2025-10-09 23:27:51,050 - INFO - STDOUT -   ...apps fetched for 4200/11319 users
+2025-10-09 23:27:54,304 - INFO - STDOUT -   ...apps fetched for 4225/11319 users
+2025-10-09 23:27:57,864 - INFO - STDOUT -   ...apps fetched for 4250/11319 users
+2025-10-09 23:28:02,648 - INFO - STDOUT -   ...apps fetched for 4275/11319 users
+2025-10-09 23:28:06,497 - INFO - STDOUT -   ...apps fetched for 4300/11319 users
+2025-10-09 23:28:09,780 - INFO - STDOUT -   ...apps fetched for 4325/11319 users
+2025-10-09 23:28:14,366 - INFO - STDOUT -   ...apps fetched for 4350/11319 users
+2025-10-09 23:28:18,248 - INFO - STDOUT -   ...apps fetched for 4375/11319 users
+2025-10-09 23:28:21,562 - INFO - STDOUT -   ...apps fetched for 4400/11319 users
+2025-10-09 23:28:25,086 - INFO - STDOUT -   ...apps fetched for 4425/11319 users
+2025-10-09 23:28:29,822 - INFO - STDOUT -   ...apps fetched for 4450/11319 users
+2025-10-09 23:28:34,230 - INFO - STDOUT -   ...apps fetched for 4475/11319 users
+2025-10-09 23:28:38,045 - INFO - STDOUT -   ...apps fetched for 4500/11319 users
+2025-10-09 23:28:41,783 - INFO - STDOUT -   ...apps fetched for 4525/11319 users
+2025-10-09 23:28:45,713 - INFO - STDOUT -   ...apps fetched for 4550/11319 users
+2025-10-09 23:28:49,499 - INFO - STDOUT -   ...apps fetched for 4575/11319 users
+2025-10-09 23:28:52,903 - INFO - STDOUT -   ...apps fetched for 4600/11319 users
+2025-10-09 23:28:56,152 - INFO - STDOUT -   ...apps fetched for 4625/11319 users
+2025-10-09 23:29:00,886 - INFO - STDOUT -   ...apps fetched for 4650/11319 users
+2025-10-09 23:29:04,160 - INFO - STDOUT -   ...apps fetched for 4675/11319 users
+2025-10-09 23:29:08,069 - INFO - STDOUT -   ...apps fetched for 4700/11319 users
+2025-10-09 23:29:11,812 - INFO - STDOUT -   ...apps fetched for 4725/11319 users
+2025-10-09 23:29:16,399 - INFO - STDOUT -   ...apps fetched for 4750/11319 users
+2025-10-09 23:29:19,706 - INFO - STDOUT -   ...apps fetched for 4775/11319 users
+2025-10-09 23:29:23,385 - INFO - STDOUT -   ...apps fetched for 4800/11319 users
+2025-10-09 23:29:27,462 - INFO - STDOUT -   ...apps fetched for 4825/11319 users
+2025-10-09 23:29:31,401 - INFO - STDOUT -   ...apps fetched for 4850/11319 users
+2025-10-09 23:29:35,540 - INFO - STDOUT -   ...apps fetched for 4875/11319 users
+2025-10-09 23:29:39,308 - INFO - STDOUT -   ...apps fetched for 4900/11319 users
+2025-10-09 23:29:44,196 - INFO - STDOUT -   ...apps fetched for 4925/11319 users
+2025-10-09 23:29:47,647 - INFO - STDOUT -   ...apps fetched for 4950/11319 users
+2025-10-09 23:29:51,439 - INFO - STDOUT -   ...apps fetched for 4975/11319 users
+2025-10-09 23:29:55,713 - INFO - STDOUT -   ...apps fetched for 5000/11319 users
+2025-10-09 23:29:59,605 - INFO - STDOUT -   ...apps fetched for 5025/11319 users
+2025-10-09 23:30:02,940 - INFO - STDOUT -   ...apps fetched for 5050/11319 users
+2025-10-09 23:30:07,108 - INFO - STDOUT -   ...apps fetched for 5075/11319 users
+2025-10-09 23:30:11,454 - INFO - STDOUT -   ...apps fetched for 5100/11319 users
+2025-10-09 23:30:14,991 - INFO - STDOUT -   ...apps fetched for 5125/11319 users
+2025-10-09 23:30:18,711 - INFO - STDOUT -   ...apps fetched for 5150/11319 users
+2025-10-09 23:30:23,016 - INFO - STDOUT -   ...apps fetched for 5175/11319 users
+2025-10-09 23:30:27,208 - INFO - STDOUT -   ...apps fetched for 5200/11319 users
+2025-10-09 23:30:30,691 - INFO - STDOUT -   ...apps fetched for 5225/11319 users
+2025-10-09 23:30:34,358 - INFO - STDOUT -   ...apps fetched for 5250/11319 users
+2025-10-09 23:30:41,212 - INFO - STDOUT -   ...apps fetched for 5275/11319 users
+2025-10-09 23:33:02,445 - INFO - STDOUT -   ...apps fetched for 5300/11319 users
+2025-10-09 23:33:06,052 - INFO - STDOUT -   ...apps fetched for 5325/11319 users
+2025-10-09 23:33:09,603 - INFO - STDOUT -   ...apps fetched for 5350/11319 users
+2025-10-09 23:33:14,213 - INFO - STDOUT -   ...apps fetched for 5375/11319 users
+2025-10-09 23:33:17,947 - INFO - STDOUT -   ...apps fetched for 5400/11319 users
+2025-10-09 23:33:21,339 - INFO - STDOUT -   ...apps fetched for 5425/11319 users
+2025-10-09 23:33:25,190 - INFO - STDOUT -   ...apps fetched for 5450/11319 users
+2025-10-09 23:33:29,643 - INFO - STDOUT -   ...apps fetched for 5475/11319 users
+2025-10-09 23:33:33,018 - INFO - STDOUT -   ...apps fetched for 5500/11319 users
+2025-10-09 23:33:36,170 - INFO - STDOUT -   ...apps fetched for 5525/11319 users
+2025-10-09 23:33:40,299 - INFO - STDOUT -   ...apps fetched for 5550/11319 users
+2025-10-09 23:33:44,287 - INFO - STDOUT -   ...apps fetched for 5575/11319 users
+2025-10-09 23:33:48,501 - INFO - STDOUT -   ...apps fetched for 5600/11319 users
+2025-10-09 23:33:52,390 - INFO - STDOUT -   ...apps fetched for 5625/11319 users
+2025-10-09 23:33:57,084 - INFO - STDOUT -   ...apps fetched for 5650/11319 users
+2025-10-09 23:34:00,369 - INFO - STDOUT -   ...apps fetched for 5675/11319 users
+2025-10-09 23:34:04,855 - INFO - STDOUT -   ...apps fetched for 5700/11319 users
+2025-10-09 23:34:08,621 - INFO - STDOUT -   ...apps fetched for 5725/11319 users
+2025-10-09 23:34:12,949 - INFO - STDOUT -   ...apps fetched for 5750/11319 users
+2025-10-09 23:34:16,825 - INFO - STDOUT -   ...apps fetched for 5775/11319 users
+2025-10-09 23:34:20,425 - INFO - STDOUT -   ...apps fetched for 5800/11319 users
+2025-10-09 23:34:24,714 - INFO - STDOUT -   ...apps fetched for 5825/11319 users
+2025-10-09 23:34:28,506 - INFO - STDOUT -   ...apps fetched for 5850/11319 users
+2025-10-09 23:34:31,721 - INFO - STDOUT -   ...apps fetched for 5875/11319 users
+2025-10-09 23:34:35,580 - INFO - STDOUT -   ...apps fetched for 5900/11319 users
+2025-10-09 23:34:39,697 - INFO - STDOUT -   ...apps fetched for 5925/11319 users
+2025-10-09 23:34:43,657 - INFO - STDOUT -   ...apps fetched for 5950/11319 users
+2025-10-09 23:34:47,090 - INFO - STDOUT -   ...apps fetched for 5975/11319 users
+2025-10-09 23:34:50,914 - INFO - STDOUT -   ...apps fetched for 6000/11319 users
+2025-10-09 23:34:56,169 - INFO - STDOUT -   ...apps fetched for 6025/11319 users
+2025-10-09 23:34:59,692 - INFO - STDOUT -   ...apps fetched for 6050/11319 users
+2025-10-09 23:35:03,370 - INFO - STDOUT -   ...apps fetched for 6075/11319 users
+2025-10-09 23:35:07,679 - INFO - STDOUT -   ...apps fetched for 6100/11319 users
+2025-10-09 23:35:11,099 - INFO - STDOUT -   ...apps fetched for 6125/11319 users
+2025-10-09 23:35:14,442 - INFO - STDOUT -   ...apps fetched for 6150/11319 users
+2025-10-09 23:35:18,423 - INFO - STDOUT -   ...apps fetched for 6175/11319 users
+2025-10-09 23:35:22,719 - INFO - STDOUT -   ...apps fetched for 6200/11319 users
+2025-10-09 23:35:26,476 - INFO - STDOUT -   ...apps fetched for 6225/11319 users
+2025-10-09 23:35:29,854 - INFO - STDOUT -   ...apps fetched for 6250/11319 users
+2025-10-09 23:35:33,872 - INFO - STDOUT -   ...apps fetched for 6275/11319 users
+2025-10-09 23:35:37,938 - INFO - STDOUT -   ...apps fetched for 6300/11319 users
+2025-10-09 23:35:41,281 - INFO - STDOUT -   ...apps fetched for 6325/11319 users
+2025-10-09 23:35:44,591 - INFO - STDOUT -   ...apps fetched for 6350/11319 users
+2025-10-09 23:35:48,581 - INFO - STDOUT -   ...apps fetched for 6375/11319 users
+2025-10-09 23:35:52,547 - INFO - STDOUT -   ...apps fetched for 6400/11319 users
+2025-10-09 23:35:55,692 - INFO - STDOUT -   ...apps fetched for 6425/11319 users
+2025-10-09 23:35:59,530 - INFO - STDOUT -   ...apps fetched for 6450/11319 users
+2025-10-09 23:36:04,072 - INFO - STDOUT -   ...apps fetched for 6475/11319 users
+2025-10-09 23:36:07,195 - INFO - STDOUT -   ...apps fetched for 6500/11319 users
+2025-10-09 23:36:10,874 - INFO - STDOUT -   ...apps fetched for 6525/11319 users
+2025-10-09 23:36:14,680 - INFO - STDOUT -   ...apps fetched for 6550/11319 users
+2025-10-09 23:36:19,297 - INFO - STDOUT -   ...apps fetched for 6575/11319 users
+2025-10-09 23:36:22,518 - INFO - STDOUT -   ...apps fetched for 6600/11319 users
+2025-10-09 23:36:26,215 - INFO - STDOUT -   ...apps fetched for 6625/11319 users
+2025-10-09 23:36:29,925 - INFO - STDOUT -   ...apps fetched for 6650/11319 users
+2025-10-09 23:36:33,917 - INFO - STDOUT -   ...apps fetched for 6675/11319 users
+2025-10-09 23:36:37,414 - INFO - STDOUT -   ...apps fetched for 6700/11319 users
+2025-10-09 23:36:41,134 - INFO - STDOUT -   ...apps fetched for 6725/11319 users
+2025-10-09 23:36:44,756 - INFO - STDOUT -   ...apps fetched for 6750/11319 users
+2025-10-09 23:36:49,123 - INFO - STDOUT -   ...apps fetched for 6775/11319 users
+2025-10-09 23:36:52,432 - INFO - STDOUT -   ...apps fetched for 6800/11319 users
+2025-10-09 23:36:55,711 - INFO - STDOUT -   ...apps fetched for 6825/11319 users
+2025-10-09 23:37:00,498 - INFO - STDOUT -   ...apps fetched for 6850/11319 users
+2025-10-09 23:37:04,414 - INFO - STDOUT -   ...apps fetched for 6875/11319 users
+2025-10-09 23:37:07,627 - INFO - STDOUT -   ...apps fetched for 6900/11319 users
+2025-10-09 23:37:11,944 - INFO - STDOUT -   ...apps fetched for 6925/11319 users
+2025-10-09 23:37:15,994 - INFO - STDOUT -   ...apps fetched for 6950/11319 users
+2025-10-09 23:37:19,181 - INFO - STDOUT -   ...apps fetched for 6975/11319 users
+2025-10-09 23:37:22,918 - INFO - STDOUT -   ...apps fetched for 7000/11319 users
+2025-10-09 23:37:26,360 - INFO - STDOUT -   ...apps fetched for 7025/11319 users
+2025-10-09 23:37:30,865 - INFO - STDOUT -   ...apps fetched for 7050/11319 users
+2025-10-09 23:37:34,674 - INFO - STDOUT -   ...apps fetched for 7075/11319 users
+2025-10-09 23:37:37,945 - INFO - STDOUT -   ...apps fetched for 7100/11319 users
+2025-10-09 23:37:42,326 - INFO - STDOUT -   ...apps fetched for 7125/11319 users
+2025-10-09 23:37:45,728 - INFO - STDOUT -   ...apps fetched for 7150/11319 users
+2025-10-09 23:37:49,462 - INFO - STDOUT -   ...apps fetched for 7175/11319 users
+2025-10-09 23:37:53,133 - INFO - STDOUT -   ...apps fetched for 7200/11319 users
+2025-10-09 23:37:57,815 - INFO - STDOUT -   ...apps fetched for 7225/11319 users
+2025-10-09 23:38:01,308 - INFO - STDOUT -   ...apps fetched for 7250/11319 users
+2025-10-09 23:38:04,904 - INFO - STDOUT -   ...apps fetched for 7275/11319 users
+2025-10-09 23:38:08,780 - INFO - STDOUT -   ...apps fetched for 7300/11319 users
+2025-10-09 23:38:12,951 - INFO - STDOUT -   ...apps fetched for 7325/11319 users
+2025-10-09 23:38:16,909 - INFO - STDOUT -   ...apps fetched for 7350/11319 users
+2025-10-09 23:38:20,927 - INFO - STDOUT -   ...apps fetched for 7375/11319 users
+2025-10-09 23:38:25,315 - INFO - STDOUT -   ...apps fetched for 7400/11319 users
+2025-10-09 23:38:28,781 - INFO - STDOUT -   ...apps fetched for 7425/11319 users
+2025-10-09 23:38:32,049 - INFO - STDOUT -   ...apps fetched for 7450/11319 users
+2025-10-09 23:38:36,019 - INFO - STDOUT -   ...apps fetched for 7475/11319 users
+2025-10-09 23:38:40,662 - INFO - STDOUT -   ...apps fetched for 7500/11319 users
+2025-10-09 23:38:43,857 - INFO - STDOUT -   ...apps fetched for 7525/11319 users
+2025-10-09 23:38:47,631 - INFO - STDOUT -   ...apps fetched for 7550/11319 users
+2025-10-09 23:38:51,315 - INFO - STDOUT -   ...apps fetched for 7575/11319 users
+2025-10-09 23:38:55,712 - INFO - STDOUT -   ...apps fetched for 7600/11319 users
+2025-10-09 23:38:59,338 - INFO - STDOUT -   ...apps fetched for 7625/11319 users
+2025-10-09 23:39:02,660 - INFO - STDOUT -   ...apps fetched for 7650/11319 users
+2025-10-09 23:39:06,943 - INFO - STDOUT -   ...apps fetched for 7675/11319 users
+2025-10-09 23:39:10,947 - INFO - STDOUT -   ...apps fetched for 7700/11319 users
+2025-10-09 23:39:14,330 - INFO - STDOUT -   ...apps fetched for 7725/11319 users
+2025-10-09 23:39:17,846 - INFO - STDOUT -   ...apps fetched for 7750/11319 users
+2025-10-09 23:39:22,306 - INFO - STDOUT -   ...apps fetched for 7775/11319 users
+2025-10-09 23:39:25,879 - INFO - STDOUT -   ...apps fetched for 7800/11319 users
+2025-10-09 23:39:30,929 - INFO - STDOUT -   ...apps fetched for 7825/11319 users
+2025-10-09 23:39:36,532 - INFO - STDOUT -   ...apps fetched for 7850/11319 users
+2025-10-09 23:39:41,714 - INFO - STDOUT -   ...apps fetched for 7875/11319 users
+2025-10-09 23:39:46,484 - INFO - STDOUT -   ...apps fetched for 7900/11319 users
+2025-10-09 23:39:51,657 - INFO - STDOUT -   ...apps fetched for 7925/11319 users
+2025-10-09 23:39:56,054 - INFO - STDOUT -   ...apps fetched for 7950/11319 users
+2025-10-09 23:40:00,235 - INFO - STDOUT -   ...apps fetched for 7975/11319 users
+2025-10-09 23:40:04,505 - INFO - STDOUT -   ...apps fetched for 8000/11319 users
+2025-10-09 23:40:07,638 - INFO - STDOUT -   ...apps fetched for 8025/11319 users
+2025-10-09 23:40:11,618 - INFO - STDOUT -   ...apps fetched for 8050/11319 users
+2025-10-09 23:40:14,941 - INFO - STDOUT -   ...apps fetched for 8075/11319 users
+2025-10-09 23:40:19,309 - INFO - STDOUT -   ...apps fetched for 8100/11319 users
+2025-10-09 23:40:22,766 - INFO - STDOUT -   ...apps fetched for 8125/11319 users
+2025-10-09 23:40:26,405 - INFO - STDOUT -   ...apps fetched for 8150/11319 users
+2025-10-09 23:40:29,690 - INFO - STDOUT -   ...apps fetched for 8175/11319 users
+2025-10-09 23:40:34,430 - INFO - STDOUT -   ...apps fetched for 8200/11319 users
+2025-10-09 23:40:38,628 - INFO - STDOUT -   ...apps fetched for 8225/11319 users
+2025-10-09 23:40:42,363 - INFO - STDOUT -   ...apps fetched for 8250/11319 users
+2025-10-09 23:40:47,112 - INFO - STDOUT -   ...apps fetched for 8275/11319 users
+2025-10-09 23:40:50,467 - INFO - STDOUT -   ...apps fetched for 8300/11319 users
+2025-10-09 23:40:53,746 - INFO - STDOUT -   ...apps fetched for 8325/11319 users
+2025-10-09 23:40:57,200 - INFO - STDOUT -   ...apps fetched for 8350/11319 users
+2025-10-09 23:41:02,032 - INFO - STDOUT -   ...apps fetched for 8375/11319 users
+2025-10-09 23:41:05,571 - INFO - STDOUT -   ...apps fetched for 8400/11319 users
+2025-10-09 23:41:09,030 - INFO - STDOUT -   ...apps fetched for 8425/11319 users
+2025-10-09 23:41:12,803 - INFO - STDOUT -   ...apps fetched for 8450/11319 users
+2025-10-09 23:41:17,186 - INFO - STDOUT -   ...apps fetched for 8475/11319 users
+2025-10-09 23:41:20,434 - INFO - STDOUT -   ...apps fetched for 8500/11319 users
+2025-10-09 23:41:23,931 - INFO - STDOUT -   ...apps fetched for 8525/11319 users
+2025-10-09 23:41:28,762 - INFO - STDOUT -   ...apps fetched for 8550/11319 users
+2025-10-09 23:41:32,177 - INFO - STDOUT -   ...apps fetched for 8575/11319 users
+2025-10-09 23:41:35,530 - INFO - STDOUT -   ...apps fetched for 8600/11319 users
+2025-10-09 23:41:38,897 - INFO - STDOUT -   ...apps fetched for 8625/11319 users
+2025-10-09 23:41:43,210 - INFO - STDOUT -   ...apps fetched for 8650/11319 users
+2025-10-09 23:41:46,713 - INFO - STDOUT -   ...apps fetched for 8675/11319 users
+2025-10-09 23:41:50,108 - INFO - STDOUT -   ...apps fetched for 8700/11319 users
+2025-10-09 23:41:53,270 - INFO - STDOUT -   ...apps fetched for 8725/11319 users
+2025-10-09 23:41:58,138 - INFO - STDOUT -   ...apps fetched for 8750/11319 users
+2025-10-09 23:42:01,385 - INFO - STDOUT -   ...apps fetched for 8775/11319 users
+2025-10-09 23:42:04,642 - INFO - STDOUT -   ...apps fetched for 8800/11319 users
+2025-10-09 23:42:08,041 - INFO - STDOUT -   ...apps fetched for 8825/11319 users
+2025-10-09 23:42:12,268 - INFO - STDOUT -   ...apps fetched for 8850/11319 users
+2025-10-09 23:42:16,039 - INFO - STDOUT -   ...apps fetched for 8875/11319 users
+2025-10-09 23:42:19,192 - INFO - STDOUT -   ...apps fetched for 8900/11319 users
+2025-10-09 23:42:23,149 - INFO - STDOUT -   ...apps fetched for 8925/11319 users
+2025-10-09 23:42:27,178 - INFO - STDOUT -   ...apps fetched for 8950/11319 users
+2025-10-09 23:42:30,301 - INFO - STDOUT -   ...apps fetched for 8975/11319 users
+2025-10-09 23:42:34,218 - INFO - STDOUT -   ...apps fetched for 9000/11319 users
+2025-10-09 23:42:38,268 - INFO - STDOUT -   ...apps fetched for 9025/11319 users
+2025-10-09 23:42:41,963 - INFO - STDOUT -   ...apps fetched for 9050/11319 users
+2025-10-09 23:42:45,131 - INFO - STDOUT -   ...apps fetched for 9075/11319 users
+2025-10-09 23:42:49,185 - INFO - STDOUT -   ...apps fetched for 9100/11319 users
+2025-10-09 23:42:53,912 - INFO - STDOUT -   ...apps fetched for 9125/11319 users
+2025-10-09 23:42:57,375 - INFO - STDOUT -   ...apps fetched for 9150/11319 users
+2025-10-09 23:43:00,782 - INFO - STDOUT -   ...apps fetched for 9175/11319 users
+2025-10-09 23:43:04,394 - INFO - STDOUT -   ...apps fetched for 9200/11319 users
+2025-10-09 23:43:09,074 - INFO - STDOUT -   ...apps fetched for 9225/11319 users
+2025-10-09 23:43:12,691 - INFO - STDOUT -   ...apps fetched for 9250/11319 users
+2025-10-09 23:43:16,225 - INFO - STDOUT -   ...apps fetched for 9275/11319 users
+2025-10-09 23:43:20,189 - INFO - STDOUT -   ...apps fetched for 9300/11319 users
+2025-10-09 23:43:24,142 - INFO - STDOUT -   ...apps fetched for 9325/11319 users
+2025-10-09 23:43:27,464 - INFO - STDOUT -   ...apps fetched for 9350/11319 users
+2025-10-09 23:43:31,121 - INFO - STDOUT -   ...apps fetched for 9375/11319 users
+2025-10-09 23:43:34,936 - INFO - STDOUT -   ...apps fetched for 9400/11319 users
+2025-10-09 23:43:39,370 - INFO - STDOUT -   ...apps fetched for 9425/11319 users
+2025-10-09 23:43:43,042 - INFO - STDOUT -   ...apps fetched for 9450/11319 users
+2025-10-09 23:43:46,310 - INFO - STDOUT -   ...apps fetched for 9475/11319 users
+2025-10-09 23:43:50,865 - INFO - STDOUT -   ...apps fetched for 9500/11319 users
+2025-10-09 23:43:54,518 - INFO - STDOUT -   ...apps fetched for 9525/11319 users
+2025-10-09 23:43:57,823 - INFO - STDOUT -   ...apps fetched for 9550/11319 users
+2025-10-09 23:44:00,994 - INFO - STDOUT -   ...apps fetched for 9575/11319 users
+2025-10-09 23:44:05,838 - INFO - STDOUT -   ...apps fetched for 9600/11319 users
+2025-10-09 23:44:09,204 - INFO - STDOUT -   ...apps fetched for 9625/11319 users
+2025-10-09 23:44:12,834 - INFO - STDOUT -   ...apps fetched for 9650/11319 users
+2025-10-09 23:44:16,372 - INFO - STDOUT -   ...apps fetched for 9675/11319 users
+2025-10-09 23:44:21,068 - INFO - STDOUT -   ...apps fetched for 9700/11319 users
+2025-10-09 23:44:24,371 - INFO - STDOUT -   ...apps fetched for 9725/11319 users
+2025-10-09 23:44:28,170 - INFO - STDOUT -   ...apps fetched for 9750/11319 users
+2025-10-09 23:44:32,513 - INFO - STDOUT -   ...apps fetched for 9775/11319 users
+2025-10-09 23:44:36,056 - INFO - STDOUT -   ...apps fetched for 9800/11319 users
+2025-10-09 23:44:40,057 - INFO - STDOUT -   ...apps fetched for 9825/11319 users
+2025-10-09 23:44:43,469 - INFO - STDOUT -   ...apps fetched for 9850/11319 users
+2025-10-09 23:44:48,448 - INFO - STDOUT -   ...apps fetched for 9875/11319 users
+2025-10-09 23:44:52,001 - INFO - STDOUT -   ...apps fetched for 9900/11319 users
+2025-10-09 23:44:55,321 - INFO - STDOUT -   ...apps fetched for 9925/11319 users
+2025-10-09 23:44:59,623 - INFO - STDOUT -   ...apps fetched for 9950/11319 users
+2025-10-09 23:45:03,664 - INFO - STDOUT -   ...apps fetched for 9975/11319 users
+2025-10-09 23:45:07,041 - INFO - STDOUT -   ...apps fetched for 10000/11319 users
+2025-10-09 23:45:10,387 - INFO - STDOUT -   ...apps fetched for 10025/11319 users
+2025-10-09 23:45:14,373 - INFO - STDOUT -   ...apps fetched for 10050/11319 users
+2025-10-09 23:45:18,116 - INFO - STDOUT -   ...apps fetched for 10075/11319 users
+2025-10-09 23:45:21,467 - INFO - STDOUT -   ...apps fetched for 10100/11319 users
+2025-10-09 23:45:24,847 - INFO - STDOUT -   ...apps fetched for 10125/11319 users
+2025-10-09 23:45:28,776 - INFO - STDOUT -   ...apps fetched for 10150/11319 users
+2025-10-09 23:45:32,642 - INFO - STDOUT -   ...apps fetched for 10175/11319 users
+2025-10-09 23:45:35,962 - INFO - STDOUT -   ...apps fetched for 10200/11319 users
+2025-10-09 23:45:39,337 - INFO - STDOUT -   ...apps fetched for 10225/11319 users
+2025-10-09 23:45:43,084 - INFO - STDOUT -   ...apps fetched for 10250/11319 users
+2025-10-09 23:45:47,190 - INFO - STDOUT -   ...apps fetched for 10275/11319 users
+2025-10-09 23:45:50,453 - INFO - STDOUT -   ...apps fetched for 10300/11319 users
+2025-10-09 23:45:54,079 - INFO - STDOUT -   ...apps fetched for 10325/11319 users
+2025-10-09 23:45:58,610 - INFO - STDOUT -   ...apps fetched for 10350/11319 users
+2025-10-09 23:46:02,289 - INFO - STDOUT -   ...apps fetched for 10375/11319 users
+2025-10-09 23:46:05,727 - INFO - STDOUT -   ...apps fetched for 10400/11319 users
+2025-10-09 23:46:09,803 - INFO - STDOUT -   ...apps fetched for 10425/11319 users
+2025-10-09 23:46:13,767 - INFO - STDOUT -   ...apps fetched for 10450/11319 users
+2025-10-09 23:46:17,207 - INFO - STDOUT -   ...apps fetched for 10475/11319 users
+2025-10-09 23:46:21,346 - INFO - STDOUT -   ...apps fetched for 10500/11319 users
+2025-10-09 23:46:24,764 - INFO - STDOUT -   ...apps fetched for 10525/11319 users
+2025-10-09 23:46:28,851 - INFO - STDOUT -   ...apps fetched for 10550/11319 users
+2025-10-09 23:46:32,371 - INFO - STDOUT -   ...apps fetched for 10575/11319 users
+2025-10-09 23:46:35,729 - INFO - STDOUT -   ...apps fetched for 10600/11319 users
+2025-10-09 23:46:39,600 - INFO - STDOUT -   ...apps fetched for 10625/11319 users
+2025-10-09 23:46:43,925 - INFO - STDOUT -   ...apps fetched for 10650/11319 users
+2025-10-09 23:46:47,969 - INFO - STDOUT -   ...apps fetched for 10675/11319 users
+2025-10-09 23:46:51,753 - INFO - STDOUT -   ...apps fetched for 10700/11319 users
+2025-10-09 23:46:55,789 - INFO - STDOUT -   ...apps fetched for 10725/11319 users
+2025-10-09 23:46:59,307 - INFO - STDOUT -   ...apps fetched for 10750/11319 users
+2025-10-09 23:47:02,957 - INFO - STDOUT -   ...apps fetched for 10775/11319 users
+2025-10-09 23:47:06,421 - INFO - STDOUT -   ...apps fetched for 10800/11319 users
+2025-10-09 23:47:11,303 - INFO - STDOUT -   ...apps fetched for 10825/11319 users
+2025-10-09 23:47:14,900 - INFO - STDOUT -   ...apps fetched for 10850/11319 users
+2025-10-09 23:47:18,436 - INFO - STDOUT -   ...apps fetched for 10875/11319 users
+2025-10-09 23:47:23,219 - INFO - STDOUT -   ...apps fetched for 10900/11319 users
+2025-10-09 23:47:26,762 - INFO - STDOUT -   ...apps fetched for 10925/11319 users
+2025-10-09 23:47:30,447 - INFO - STDOUT -   ...apps fetched for 10950/11319 users
+2025-10-09 23:47:33,712 - INFO - STDOUT -   ...apps fetched for 10975/11319 users
+2025-10-09 23:47:38,216 - INFO - STDOUT -   ...apps fetched for 11000/11319 users
+2025-10-09 23:47:41,752 - INFO - STDOUT -   ...apps fetched for 11025/11319 users
+2025-10-09 23:47:45,435 - INFO - STDOUT -   ...apps fetched for 11050/11319 users
+2025-10-09 23:47:49,181 - INFO - STDOUT -   ...apps fetched for 11075/11319 users
+2025-10-09 23:47:53,147 - INFO - STDOUT -   ...apps fetched for 11100/11319 users
+2025-10-09 23:47:56,530 - INFO - STDOUT -   ...apps fetched for 11125/11319 users
+2025-10-09 23:48:00,214 - INFO - STDOUT -   ...apps fetched for 11150/11319 users
+2025-10-09 23:48:04,178 - INFO - STDOUT -   ...apps fetched for 11175/11319 users
+2025-10-09 23:48:07,980 - INFO - STDOUT -   ...apps fetched for 11200/11319 users
+2025-10-09 23:48:11,583 - INFO - STDOUT -   ...apps fetched for 11225/11319 users
+2025-10-09 23:48:14,818 - INFO - STDOUT -   ...apps fetched for 11250/11319 users
+2025-10-09 23:48:18,541 - INFO - STDOUT -   ...apps fetched for 11275/11319 users
+2025-10-09 23:48:22,386 - INFO - STDOUT -   ...apps fetched for 11300/11319 users
+2025-10-09 23:48:29,684 - INFO - STDOUT -     -> user_applications.csv (rows=277888)
+2025-10-09 23:48:29,685 - INFO - STDOUT - [3/3] Merging on User ID ...
+2025-10-09 23:48:37,186 - INFO - STDOUT -     -> users_with_applications.csv (rows=296181)
+2025-10-09 23:48:38,124 - INFO - STDOUT -     -> FinalOutputData.csv (rows=296181)
